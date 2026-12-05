@@ -102,8 +102,8 @@
     shareFallback.hidden = true;
     if (navigator.share) {
       try {
-        await navigator.share({ title: 'Quebrada Feliz', text: 'Toda rua tem uma história. Conheça a Quebrada Feliz.', url: url.href });
-        shareStatus.textContent = 'Obrigado por levar essa história adiante.';
+        await navigator.share({ title: 'Quebrada Feliz', text: 'Conheça o Quebrada Feliz, um projeto em prol das crianças da quebrada.', url: url.href });
+        shareStatus.textContent = 'Obrigado por compartilhar o projeto.';
         return;
       } catch (error) { if (error.name === 'AbortError') return; }
     }
@@ -112,4 +112,25 @@
     }
     showShareFallback(url.href);
   });
+
+  const photoDialog = document.querySelector('#foto-do-projeto');
+  if (photoDialog && typeof photoDialog.showModal === 'function') {
+    document.querySelectorAll('[data-open-photo]').forEach(link => {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        try {
+          photoDialog.showModal();
+          document.body.classList.add('photo-open');
+          event.preventDefault();
+        } catch { /* Keep the original image link available if the dialog cannot open. */ }
+      });
+    });
+    photoDialog.addEventListener('close', () => document.body.classList.remove('photo-open'));
+    photoDialog.addEventListener('click', event => {
+      if (event.target !== photoDialog) return;
+      const bounds = photoDialog.getBoundingClientRect();
+      if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom) photoDialog.close();
+    });
+  }
 })();
