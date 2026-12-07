@@ -3,141 +3,199 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5faff">
-  <meta name="description" content="Quebrada Feliz: projeto em prol das crianças da quebrada. Conheça os registros do projeto e uma narrativa ilustrativa sobre encontros e pertencimento.">
-  <meta property="og:title" content="Quebrada Feliz — toda rua tem uma história">
-  <meta property="og:description" content="Conheça os registros do Quebrada Feliz, projeto em prol das crianças da quebrada, e uma narrativa ilustrativa sobre encontros e pertencimento.">
+  <meta name="theme-color" content="#174be8">
+  <meta name="description" content="O Quebrada Feliz une cultura, lazer e cuidado para crianças e jovens da comunidade. Conheça nossa história e descubra como somar pelo Instagram oficial.">
+  <meta property="og:title" content="Quebrada Feliz — crescer junto é mais feliz">
+  <meta property="og:description" content="Uma amizade de infância virou um projeto pela comunidade. Conheça essa história e venha somar.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:url" content="https://bradock-li.github.io/QUEBRADA-FELIZ-/">
+  <meta property="og:image" content="https://bradock-li.github.io/QUEBRADA-FELIZ-/assets/quebrada-feliz-brincadeira-com-bola.jpeg">
+  <meta property="og:image:alt" content="Crianças e jovens brincando com uma bola em um campo gramado.">
   <link rel="canonical" href="https://bradock-li.github.io/QUEBRADA-FELIZ-/">
-  <title>Quebrada Feliz — toda rua tem uma história</title>
-  <link rel="icon" href="./assets/sun.svg?v=azul-20261117" type="image/svg+xml">
+  <title>Quebrada Feliz — crescer junto é mais feliz</title>
+  <link rel="icon" href="./assets/sun.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=projeto-20261204">
-  <script src="./script.js?v=projeto-20261204" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=street-20261207">
+  <script src="./script.js?v=street-20261207" defer></script>
 </head>
-<body>
+<body id="inicio">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <div class="reading-progress" aria-hidden="true"><span></span></div>
-  <header class="site-header" id="inicio">
-    <a class="brand" href="#inicio" aria-label="Quebrada Feliz, início"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg><span>quebrada <br><b>feliz.</b></span></a>
-    <nav class="main-nav" aria-label="Navegação principal" id="navegacao">
-      <a href="#sobre">O projeto</a><a href="#registros">Registros</a><a href="#capitulos">O conto</a>
-    </nav>
-    <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="Quebrada Feliz, início"><svg aria-hidden="true" viewBox="0 0 60 60"><use href="#sun"/></svg><span>quebrada<br><b>feliz.</b></span></a>
+      <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
+      <nav class="main-nav" id="navegacao" aria-label="Navegação principal">
+        <a href="#sobre">O projeto</a><a href="#historia">Nossa história</a><a href="#impacto">Nosso impacto</a>
+        <a class="nav-support" href="#como-ajudar">Quero somar <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#heart"/></svg></a>
+      </nav>
+    </div>
   </header>
-
   <main id="conteudo">
-    <section class="hero wrap" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">QUEBRADA FELIZ · PELAS CRIANÇAS</p>
-        <h1 id="hero-title">Toda rua tem  <br>uma <em>história.</em> <br>Aqui, a vida <br>vira encontro.</h1>
-        <p class="hero-description">Um projeto em prol das crianças da quebrada. <br>Histórias, afeto e o desejo de construir <br><strong>um futuro mais feliz.</strong></p>
-        <div class="hero-actions">
-          <a class="project-button" href="#sobre">Conhecer o projeto</a>
-          <a class="project-button project-button-secondary" href="#registros">Ver registros</a>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-speckles" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="label-tape">Da quebrada. Pelas crianças.</p>
+          <h1 id="hero-title">Crescer<br>junto é<br><span class="happy-word">mais feliz.<svg viewBox="0 0 490 28" fill="none" aria-hidden="true"><path d="M7 19C122 2 292 1 478 12M22 25C147 12 301 11 466 19" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></span></h1>
+          <p class="hero-description">Cultura, brincadeira e cuidado. Gente do bairro se unindo para fazer a infância acontecer com mais alegria.</p>
+          <div class="hero-actions"><a class="button button-blue" href="#historia">Conheça essa história</a><a class="text-link" href="#como-ajudar">Tem espaço pra você também</a></div>
+        </div>
+        <div class="hero-art" id="registros">
+          <svg class="doodle doodle-star" viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg>
+          <figure class="photo-print">
+            <span class="photo-tape" aria-hidden="true"></span>
+            <a href="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" target="_blank" rel="noopener" data-open-photo aria-label="Ampliar foto real de uma brincadeira do Quebrada Feliz">
+              <img src="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" alt="Crianças e jovens brincando com uma bola vermelha em um campo gramado." width="960" height="1280" fetchpriority="high" decoding="async">
+              <span class="photo-expand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg><span>Ver foto</span></span>
+            </a>
+            <figcaption>É sobre estar junto. <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg></figcaption>
+          </figure>
+          <div class="community-sticker" aria-hidden="true"><svg viewBox="0 0 60 60"><use href="#smile"/></svg><span>Feito<br>pela gente.</span></div>
+          <p class="photo-note">Um registro real do nosso projeto.</p>
         </div>
       </div>
-      <div class="hero-art">
-        <div class="photo-frame"><img class="hero-photo" src="./assets/quebrada-hero.webp" alt="Cena ilustrativa de uma rua de casas coloridas, árvores e vizinhos ao sol da tarde." width="1536" height="1024" fetchpriority="high"><span class="photo-grain" aria-hidden="true"></span></div>
-        <div class="hero-stamp" aria-hidden="true"><svg viewBox="0 0 60 60"><use href="#sun"/></svg><span>É sobre <br><i>pertencer.</i></span></div>
-        <div class="photo-caption"><span>O EXTRAORDINÁRIO MORA NO COTIDIANO.</span><span aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></span></div>
-        <span class="image-label">UM LUGAR IMAGINADO. UM SENTIMENTO FAMILIAR.</span>
-      </div>
-      <div class="hero-bottom"><span>UM PROJETO PELAS CRIANÇAS</span><span>AFETO <svg class="hero-bottom-sun" viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg> PERTENCIMENTO</span><a href="#sobre">ROLE SEM PRESSA <span aria-hidden="true">↓</span></a></div>
+      <div class="word-strip" aria-hidden="true"><div><span>Cultura</span><svg viewBox="0 0 60 60"><use href="#sun"/></svg><span>Afeto</span><svg viewBox="0 0 60 60"><use href="#sun"/></svg><span>Brincadeira</span><svg viewBox="0 0 60 60"><use href="#sun"/></svg><span>Futuro</span><svg viewBox="0 0 60 60"><use href="#sun"/></svg><span>Comunidade</span></div></div>
     </section>
 
-    <section class="intro" id="sobre" aria-labelledby="intro-title">
-      <div class="wrap intro-inner">
-        <p class="eyebrow">PRA CHEGAR MAIS PERTO</p>
-        <h2 id="intro-title" class="reveal">Não é só um lugar <br>no mapa. É um lugar <br><em>na gente.</em></h2>
-        <div class="intro-bottom"><svg class="intro-sun" viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg><p>O Quebrada Feliz é um projeto em prol das crianças da quebrada. Aqui, você pode conhecer um registro das atividades e compartilhar o projeto com outras pessoas.</p></div>
-      </div>
-    </section>
-
-    <section class="project-records wrap" id="registros" aria-labelledby="records-title">
-      <div class="records-copy reveal">
-        <p class="eyebrow">REGISTROS DO PROJETO</p>
-        <h2 id="records-title">Um registro,<br><em>muitas histórias.</em></h2>
-        <p>Crianças e jovens em uma brincadeira com bola. Um registro real do Quebrada Feliz, que você pode abrir para ver por inteiro.</p>
-        <a class="records-full-photo" href="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" target="_blank" rel="noopener" data-open-photo>Ver foto completa</a>
-      </div>
-      <figure class="records-photo reveal">
-        <img src="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" alt="Crianças e jovens participam de uma brincadeira com uma bola vermelha em um campo gramado." width="960" height="1280" loading="lazy" decoding="async">
-        <figcaption><span>01 — BRINCADEIRA COM BOLA</span><span>QUEBRADA FELIZ</span></figcaption>
-      </figure>
-    </section>
-
-    <section class="chapter-index wrap" id="capitulos" aria-labelledby="chapters-title" aria-describedby="story-note">
-      <div class="index-heading">
-        <p class="eyebrow">UMA LEITURA SOBRE PERTENCIMENTO</p>
-        <h2 id="chapters-title">Um conto sobre <br><em>estar junto.</em></h2>
-        <p class="story-notice" id="story-note">Os três capítulos a seguir são um <strong>conto fictício</strong>, com personagens e acontecimentos imaginários. Para conhecer um registro real do projeto, visite a seção <a href="#registros">Registros</a>.</p>
-        <p class="story-reading-time" data-reading-time>3 MIN DE LEITURA</p>
-      </div>
-      <ol class="chapter-links">
-        <li><a href="#capitulo-1"><span class="chapter-number">01</span><span><small>AS RAÍZES</small>A rua que sabia nosso nome</span><b aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></a></li>
-        <li><a href="#capitulo-2"><span class="chapter-number">02</span><span><small>OS ENCONTROS</small>Quando o “eu” virou “a gente”</span><b aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></a></li>
-        <li><a href="#capitulo-3"><span class="chapter-number">03</span><span><small>O QUE FICA</small>Feliz é o que se faz junto</span><b aria-hidden="true"><svg class="icon-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></b></a></li>
-      </ol>
-    </section>
-
-    <article class="story" aria-label="A história da Quebrada Feliz">
-      <section class="chapter wrap" id="capitulo-1" aria-labelledby="chapter-one-title">
-        <aside class="chapter-aside"><span class="chapter-number large">01</span><p>AS RAÍZES</p><div class="chapter-line"></div><span>O começo de tudo.</span></aside>
-        <div class="chapter-content">
-          <p class="eyebrow reveal">CAPÍTULO UM</p><h2 id="chapter-one-title" class="reveal">A rua que sabia <br><em>nosso nome.</em></h2>
-          <div class="story-text reveal"><p class="drop-cap">Antes de aprender o nome da rua, eu já conhecia o barulho dela. O portão da dona Rosa abrindo cedo. O rádio do seu Zeca na hora do almoço. A bola batendo no muro e alguém gritando: “Foi mal, vizinho!”</p><p>Minha mãe dizia que a gente morava numa casa pequena. Eu nunca entendi muito bem. Porque a cozinha parecia continuar na cozinha da vizinha, o quintal ia até a esquina e sempre havia mais uma cadeira quando alguém chegava.</p><p>Não era um lugar perfeito. Tinha dia difícil, condução cheia e conta esperando em cima da mesa. Mas tinha também uma coisa que eu só fui aprender a nomear muito depois: a certeza de não estar sozinho.</p></div>
-          <blockquote class="inline-quote reveal">“Eu achava que todo mundo <br>crescia sendo chamado <br>pelo nome na rua.”</blockquote>
-          <div class="chapter-foot"><span>MEMÓRIAS QUE CRIAM RAIZ</span><a href="#capitulo-2" aria-label="Continuar para o capítulo dois">Próximo capítulo <span aria-hidden="true">↓</span></a></div>
+    <section class="about section-space" id="sobre" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="section-heading reveal"><p class="eyebrow">Nossa raiz é a comunidade</p><h2 id="about-title">Quem é de<br> casa <span class="marker">cuida.</span></h2></div>
+        <div class="about-copy reveal">
+          <p class="lead">O Quebrada Feliz nasceu da amizade de dois moradores e da vontade de levar às crianças do bairro a alegria que marcou a própria infância.</p>
+          <p>Hoje, moradores, voluntários e comerciantes locais constroem essa caminhada juntos, com encontros de cultura, lazer e acolhimento na Praça do Vitória.</p>
+          <p>Um projeto que reconhece a força de quem vive aqui e acredita nas oportunidades que a comunidade pode criar.</p>
+          <div class="topic-tags" aria-label="O que nos move"><span>Cultura de rua</span><span>Infância com afeto</span><span>União de verdade</span></div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <figure class="interlude-photo"><img src="./assets/quebrada-hero.webp" alt="Detalhes das fachadas coloridas da rua imaginada, iluminadas pelo fim de tarde." width="1536" height="1024" loading="lazy"><figcaption><span>01 — A PAISAGEM DE QUEM PERTENCE</span><span>IMAGEM ILUSTRATIVA</span></figcaption></figure>
+    <section class="impact section-space" id="impacto" aria-labelledby="impact-title">
+      <div class="wrap">
+        <div class="impact-heading reveal"><div><p class="eyebrow">Olha o que a união faz</p><h2 id="impact-title">A brincadeira<br><span>ficou maior.</span></h2></div><p>Mais gente somando.<br>Mais crianças fazendo parte.<br><strong>Um Dia das Crianças de cada vez.</strong></p></div>
+        <ol class="impact-grid" aria-label="Participação no Dia das Crianças em cada ano">
+          <li class="reveal"><span class="year-label">2023</span><span class="stat-prefix">Mais de</span><strong class="stat-number">80</strong><span class="stat-unit">crianças</span></li>
+          <li class="reveal"><span class="year-label">2024</span><span class="stat-prefix">Mais de</span><strong class="stat-number">150</strong><span class="stat-unit">crianças</span></li>
+          <li class="reveal"><span class="year-label">2025</span><span class="stat-prefix">Mais de</span><strong class="stat-number">350</strong><span class="stat-unit">crianças</span></li>
+          <li class="impact-latest reveal"><span class="year-label">2026</span><span class="stat-prefix">Mais de</span><strong class="stat-number">550</strong><span class="stat-unit">crianças</span><svg aria-hidden="true" viewBox="0 0 60 60"><use href="#sun"/></svg></li>
+        </ol>
+        <p class="impact-caption">Público de cada edição do Dia das Crianças, conforme os registros informados pelo projeto.</p>
+      </div>
+    </section>
 
-      <section class="chapter wrap" id="capitulo-2" aria-labelledby="chapter-two-title">
-        <aside class="chapter-aside"><span class="chapter-number large">02</span><p>OS ENCONTROS</p><div class="chapter-line"></div><span>Uma ideia, muita gente.</span></aside>
-        <div class="chapter-content">
-          <p class="eyebrow reveal">CAPÍTULO DOIS</p><h2 id="chapter-two-title" class="reveal">Quando o “eu” <br>virou <em>“a gente”.</em></h2>
-          <div class="story-text reveal"><p>Foi num sábado qualquer que a ideia apareceu. Dona Rosa colocou duas cadeiras na calçada. Seu Zeca trouxe uma mesa. Minha mãe chegou com café. Alguém perguntou por que a gente não fazia aquilo mais vezes.</p><p>A conversa foi ganhando corpo. A vizinha queria trocar livros. O menino da esquina queria mostrar as músicas que escrevia. Quem sabia cozinhar se ofereceu para ensinar. Quem não sabia por onde começar ficou para ajudar.</p><p>Na semana seguinte, tinha uma toalha estendida, livros empilhados e um cartaz escrito à mão: “Chega mais.” Nada tinha ficado magicamente fácil. Mas uma coisa havia mudado: as ideias já não precisavam nascer e morrer dentro da mesma casa.</p><p>Foi ali que entendi. Comunidade não é só dividir um endereço. É abrir espaço para a vida do outro caber na nossa.</p></div>
-          <div class="memory-note reveal"><span class="note-pin" aria-hidden="true"></span><p>Não foi uma grande inauguração. <br>Foi só alguém dizendo: <br><strong>“Senta aqui com a gente.”</strong></p><span class="note-signature">e tudo começou.</span></div>
-          <div class="chapter-foot"><span>ENCONTRO TAMBÉM É CONSTRUÇÃO</span><a href="#capitulo-3" aria-label="Continuar para o capítulo três">Próximo capítulo <span aria-hidden="true">↓</span></a></div>
+    <section class="history section-space" id="historia" aria-labelledby="history-title">
+      <div class="wrap">
+        <div class="history-heading reveal" id="capitulos"><p class="eyebrow">Essa história também é nossa</p><h2 id="history-title">De uma lembrança<br>a <span class="marker">novos começos.</span></h2><p>Amizade, saudade e a vontade de fazer algo por quem cresce nas mesmas ruas.</p></div>
+        <div class="history-grid">
+          <aside class="history-sidebar" aria-label="Navegar pela história">
+            <p class="sidebar-label">Puxa uma cadeira.</p>
+            <nav class="chapter-nav" aria-label="Capítulos da nossa história">
+              <a href="#capitulo-1"><span>As raízes</span><small>A infância e o reencontro</small></a>
+              <a href="#capitulo-2"><span>Quem faz parte</span><small>Uma homenagem a Jefin</small></a>
+              <a href="#capitulo-3"><span>O que vem pela frente</span><small>Uma comunidade que cresce</small></a>
+            </nav>
+            <p class="reading-time" data-reading-time>Uma história para ler com calma.</p>
+            <button class="reading-toggle" type="button" aria-pressed="false"><span aria-hidden="true">Aa</span><span data-reading-label>Ampliar texto</span></button>
+            <svg class="sidebar-sun" viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg>
+          </aside>
+          <article class="story" aria-label="A história real do Quebrada Feliz">
+            <section class="chapter" id="capitulo-1" aria-labelledby="chapter-one-title">
+              <p class="chapter-tag">As raízes</p><h3 id="chapter-one-title">A alegria que ficou<br>na memória.</h3>
+              <div class="story-text">
+                <p>Antes de ganhar um nome, o Quebrada Feliz começou com uma lembrança: a alegria de ser criança e encontrar, no próprio bairro, pessoas dispostas a fazer daquele tempo algo especial.</p>
+                <p>Lucas e João cresceram nas ruas da mesma comunidade. Na infância, acompanharam uma iniciativa do Sr. Manuel, que, com uma máquina de algodão-doce e uma caixa de som, reunia a vizinhança para levar diversão às crianças. Aos poucos, chegaram voluntários, brincadeiras e lembrancinhas. Aqueles encontros ficaram guardados na memória dos dois e, anos depois, ajudariam a inspirar uma nova história.</p>
+                <p>O tempo passou, e cada um seguiu seu caminho. João encontrou na cultura hip-hop uma forma de expressão e criou a Batalha do São Francisco. O movimento nasceu na praça do bairro, chegou à Praça do Vitória e somou 12 edições de batalhas de rima, abrindo espaço para a cultura e para a voz da juventude local.</p>
+                <p>Foi nesse período que os caminhos de Lucas e João voltaram a se encontrar. A amizade da infância se transformou em uma parceria diária. Entre conversas na praça e lembranças das festas de quando eram pequenos, surgiu uma vontade compartilhada: proporcionar às crianças do bairro a mesma alegria que eles ainda carregavam na memória.</p>
+                <p>Queriam que outras crianças também tivessem encontros para recordar com carinho. Mas, durante algum tempo, faltaram recursos e apoio para transformar aquela vontade em realidade.</p>
+              </div>
+            </section>
+            <section class="chapter" id="capitulo-2" aria-labelledby="chapter-two-title">
+              <p class="chapter-tag tag-coral">Quem faz parte</p><h3 id="chapter-two-title">Jefin faz parte<br>desta história.</h3>
+              <div class="story-text">
+                <p>O reencontro com Jeferson, conhecido como Jefin, trouxe de volta outra amizade de infância. Em 2023, sua perda precoce marcou profundamente o grupo. A saudade se juntou à necessidade de estar mais perto da comunidade, fortalecer os vínculos e criar oportunidades para as crianças e os jovens que cresciam ali.</p>
+                <p>Em homenagem a Jefin, Lucas, João e seus parceiros reuniram apoios e realizaram o primeiro Dia das Crianças do projeto. Mais de 80 crianças participaram daquele encontro. A ideia que antes existia nas conversas entre amigos finalmente ocupava a praça, agora construída com a ajuda de muitas pessoas.</p>
+                <p>A memória de Jefin passou a fazer parte dessa caminhada. Sua homenagem estava na origem de uma iniciativa que encontraria continuidade no cuidado com a comunidade.</p>
+                <p>Ainda em 2023, o grupo realizou uma celebração de Natal, com apresentações de hip-hop e distribuição de cestas básicas. Mais de 100 moradores participaram. A praça voltava a ser um lugar de encontro, cultura e solidariedade.</p>
+              </div>
+            </section>
+            <div class="story-poster"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#smile"/></svg><p>Coisa boa<br>cresce quando<br><span>a gente soma.</span></p></div>
+            <section class="chapter" id="capitulo-3" aria-labelledby="chapter-three-title">
+              <p class="chapter-tag">O que vem pela frente</p><h3 id="chapter-three-title">A comunidade<br>faz acontecer.</h3>
+              <div class="story-text">
+                <p>Com o envolvimento dos moradores, dos voluntários e do comércio local, o projeto ganhou força. Cada parceria ajudava a ampliar o que podia ser oferecido às crianças.</p>
+                <p><strong>Em 2024, o Dia das Crianças reuniu mais de 150 crianças.</strong> Além dos lanches e das brincadeiras, a programação contou com cortes de cabelo gratuitos e um campeonato de futebol comunitário. O encontro crescia junto com a participação de quem acreditava nele.</p>
+                <p><strong>Em 2025, o grupo estabeleceu a meta de atender 250 crianças.</strong> Com novas parcerias e arrecadações de brinquedos, conseguiu ir além: mais de 350 crianças participaram da celebração na Praça do Vitória.</p>
+                <p><strong>Em 2026, o movimento ganhou o nome Quebrada Feliz.</strong> A equipe se organizou com pessoas dedicadas à gestão financeira e ao marketing digital e iniciou o processo de formalização como Organização Não Governamental, dando novos passos para sustentar e ampliar o trabalho.</p>
+                <p>Nesse mesmo ano, o Dia das Crianças reuniu mais de 550 crianças em uma programação dedicada à cultura, ao lazer, aos cuidados de beleza, à alimentação e ao afeto. O encontro se consolidava como uma tradição do bairro.</p>
+                <p>Aquilo que Lucas e João guardavam como uma boa lembrança da própria infância agora passava a fazer parte da infância de outras crianças.</p>
+                <p>Hoje, o Quebrada Feliz segue construindo essa história ao lado da comunidade. Seu propósito é fortalecer o desenvolvimento de crianças e jovens, valorizar a cultura local e ampliar o acesso a experiências de cuidado, convivência e aprendizagem.</p>
+                <p>Entre os próximos passos estão a realização da segunda edição da festa de Natal e a preparação de oficinas gratuitas de hip-hop, dança e grafite, além de um curso de barbeiro. O desejo é que o acolhimento vivido nos dias de festa encontre continuidade em oportunidades de aprender, criar e construir novos caminhos dentro da própria comunidade.</p>
+                <p>Essa caminhada reúne moradores, voluntários, comerciantes e parceiros. Cada pessoa pode contribuir de uma forma: dedicando tempo, compartilhando conhecimento, oferecendo produtos e serviços ou ajudando com materiais e recursos financeiros.</p>
+                <p>O Quebrada Feliz nasceu de uma amizade, cresceu com a participação da comunidade e carrega a memória de quem faz parte de sua origem.</p>
+                <p><strong>A alegria que marcou a infância de dois amigos continua encontrando novos caminhos. E cada pessoa que chega para somar ajuda a fazer essa história seguir em frente.</strong></p>
+              </div>
+              <a class="button button-blue story-support" href="#como-ajudar">Quero fazer parte dessa história</a>
+            </section>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="quote-break" aria-label="Uma frase da história"><div class="wrap"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg><p class="reveal">A felicidade daqui <br>nunca coube dentro <br>de <em>uma casa só.</em></p><span>ELA SEMPRE GOSTOU DE ANDAR PELA RUA.</span></div></section>
-
-      <section class="chapter wrap last-chapter" id="capitulo-3" aria-labelledby="chapter-three-title">
-        <aside class="chapter-aside"><span class="chapter-number large">03</span><p>O QUE FICA</p><div class="chapter-line"></div><span>A história continua.</span></aside>
-        <div class="chapter-content">
-          <p class="eyebrow reveal">CAPÍTULO TRÊS</p><h2 id="chapter-three-title" class="reveal">Feliz é o que <br>se faz <em>junto.</em></h2>
-          <div class="story-text reveal"><p>Faz tempo que eu cresci. A rua também mudou. Algumas fachadas ganharam outras cores, chegaram novos vizinhos e os meninos que corriam atrás da bola agora têm suas próprias chaves.</p><p>Um dia, voltei e encontrei uma menina sentada na cadeira que costumava ser minha. Ela me perguntou se eu morava ali. Antes que eu respondesse, dona Rosa apareceu na porta: “Esse aí é de casa.”</p><p>Talvez seja isso que a gente leva de um lugar. Não o desenho exato das casas, mas a maneira como aprendeu a receber alguém. O cuidado que continua mesmo quando os anos passam. A coragem de puxar outra cadeira.</p><p>Chamamos essa rua de Quebrada Feliz. Não porque aqui só exista alegria. Mas porque, quando a vida aperta, ainda tem quem diga: <strong>“Pode chegar. A gente dá um jeito.”</strong></p></div>
-          <div class="end-mark" aria-label="Fim da história"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg><span>FIM? <br><b>AINDA NÃO.</b></span></div>
+    <section class="essence section-space" aria-labelledby="essence-title">
+      <div class="wrap essence-grid">
+        <div class="section-heading reveal"><p class="eyebrow">É isso que move a gente</p><h2 id="essence-title">Raiz forte.<br><span class="marker">Futuro aberto.</span></h2><svg class="essence-star" viewBox="0 0 100 100" aria-hidden="true"><use href="#spark"/></svg></div>
+        <div class="essence-accordion">
+          <details open><summary>Missão <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="detail-content"><p>Promover o desenvolvimento social, cultural e humano de crianças e jovens em situação de vulnerabilidade, por meio do lazer, do cuidado, da cultura e de oportunidades gratuitas de capacitação na própria comunidade.</p></div></details>
+          <details><summary>Visão <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="detail-content"><p>Ser uma referência de atuação social e cultural no território, consolidando uma ONG estruturada que fortaleça os vínculos da comunidade e amplie as oportunidades de futuro para a juventude periférica.</p></div></details>
+          <details><summary>Valores <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="detail-content"><ul><li><strong>Pertencimento e raízes:</strong> valorizar a história, a identidade e a força da cultura local.</li><li><strong>Cuidado e acolhimento:</strong> tratar cada criança e jovem com afeto, respeito e atenção ao bem-estar emocional.</li><li><strong>Cultura e expressão:</strong> abrir caminhos por meio da arte, do esporte e do hip-hop.</li><li><strong>Transparência e compromisso:</strong> cuidar dos recursos com responsabilidade e comunicar com clareza como o apoio contribui para as ações.</li><li><strong>União comunitária:</strong> construir cada passo junto de moradores, voluntários, parceiros e comerciantes locais.</li></ul></div></details>
         </div>
-      </section>
-    </article>
+      </div>
+    </section>
 
-    <section class="ending" aria-labelledby="ending-title"><div class="wrap ending-inner"><p class="eyebrow">AFETO TAMBÉM SE COMPARTILHA</p><h2 id="ending-title" class="reveal">O lugar muda. <br>O afeto <em>fica.</em></h2><p>Gostou de conhecer o Quebrada Feliz? <br>Compartilhe o projeto com outras pessoas.</p><div class="ending-actions"><button class="solid-button" type="button" data-share>Compartilhar o projeto</button><a href="#inicio">Voltar ao início</a></div><noscript><p class="share-instructions">Para compartilhar o projeto, copie o endereço da página.</p></noscript><p class="share-status" role="status" aria-live="polite" data-share-status></p><div class="share-fallback" data-share-fallback hidden><label for="story-url">Copie o endereço para compartilhar:</label><input id="story-url" type="url" readonly></div></div></section>
+    <section class="next-steps section-space" aria-labelledby="next-title">
+      <div class="wrap next-grid">
+        <div class="section-heading reveal"><p class="eyebrow">O próximo capítulo</p><h2 id="next-title">O cuidado<br><span class="marker">continua.</span></h2><p>Os planos que queremos tirar do papel com o apoio de mais gente.</p></div>
+        <ul class="next-list">
+          <li class="reveal"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#star"/></svg><div><h3>Natal comunitário</h3><p>Mobilização para a segunda edição da festa de Natal.</p></div></li>
+          <li class="reveal"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#music"/></svg><div><h3>Cultura que abre caminhos</h3><p>Preparação de oficinas gratuitas de hip-hop, dança e grafite.</p></div></li>
+          <li class="reveal"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#scissors"/></svg><div><h3>Aprender uma profissão</h3><p>Planejamento de um curso gratuito de barbeiro para a juventude local.</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="support section-space" id="como-ajudar" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="support-heading reveal"><p class="eyebrow">Chega mais. Vem somar.</p><h2 id="support-title">Tem espaço pra você<br> <span>nessa história.</span></h2><p>Um pouco do seu tempo, um talento compartilhado ou uma doação podem ajudar os próximos encontros a acontecer.</p></div>
+        <div class="support-grid">
+          <article class="support-card reveal"><svg class="support-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#heart"/></svg><h3>Apoie o projeto</h3><p>Contribua com recursos, alimentos, brinquedos ou materiais para os eventos e a preparação das futuras oficinas.</p><a class="button button-blue" href="https://www.instagram.com/quebrada_feliz_/" target="_blank" rel="noopener">Quero apoiar<span class="sr-only"> pelo Instagram, em nova aba</span></a></article>
+          <article class="support-card card-yellow reveal"><svg class="support-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#hands"/></svg><h3>Doe seu tempo</h3><p>Some na organização, na recreação com as crianças, na comunicação ou na preparação das próximas atividades.</p><a class="button button-blue" href="https://www.instagram.com/quebrada_feliz_/" target="_blank" rel="noopener">Quero ser voluntário<span class="sr-only"> pelo Instagram, em nova aba</span></a></article>
+          <article class="support-card card-coral reveal"><svg class="support-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="#shop"/></svg><h3>Sua empresa junto</h3><p>O comércio local faz parte dessa história. Sua empresa pode contribuir com produtos, serviços ou apoio financeiro.</p><a class="button button-blue" href="https://www.instagram.com/quebrada_feliz_/" target="_blank" rel="noopener">Quero ser parceiro<span class="sr-only"> pelo Instagram, em nova aba</span></a></article>
+        </div>
+        <div class="instagram-contact"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#instagram"/></svg><p>Converse com a equipe pelo Instagram <a href="https://www.instagram.com/quebrada_feliz_/" target="_blank" rel="noopener">@quebrada_feliz_<span class="sr-only">, em nova aba</span></a>.</p></div>
+      </div>
+    </section>
+
+    <section class="share-section" aria-labelledby="share-title"><div class="wrap share-inner"><div><p class="eyebrow">Fazer chegar também é ajudar</p><h2 id="share-title">Espalhe essa ideia.</h2><p>Apresente o Quebrada Feliz a quem pode somar.</p></div><div class="share-controls"><button class="button button-blue" type="button" data-share>Compartilhar o projeto <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#share"/></svg></button><p class="share-status" role="status" aria-live="polite" data-share-status></p><div class="share-fallback" data-share-fallback hidden><label for="project-url">Copie o endereço do projeto:</label><input id="project-url" type="url" readonly></div><noscript><p>Para compartilhar, copie o endereço desta página.</p></noscript></div></div></section>
   </main>
 
-  <footer class="site-footer wrap"><div class="footer-top"><a class="footer-brand" href="#inicio">quebrada <em>feliz.</em><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg></a><span>FEITO DE GENTE. <br>CONTADO COM AFETO.</span></div><div class="footer-bottom"><span>QUEBRADA FELIZ <span aria-hidden="true">©</span> <span data-year>2026</span></span><details><summary>Sobre esta história</summary><p>Os três capítulos apresentam um conto fictício: pessoas, acontecimentos e local descritos são imaginários. A seção “Registros do projeto” apresenta uma fotografia enviada para este site. As cenas da rua na abertura e no intervalo são ilustrativas, criadas com inteligência artificial. O conto poderá ser substituído pela história real do projeto.</p></details><a href="#inicio">DE VOLTA AO COMEÇO ↑</a></div></footer>
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><a class="brand footer-brand" href="#inicio" aria-label="Quebrada Feliz, voltar ao início"><svg viewBox="0 0 60 60" aria-hidden="true"><use href="#sun"/></svg><span>quebrada<br><b>feliz.</b></span></a><p>Da nossa infância<br>para o futuro da comunidade.</p><a class="footer-instagram" href="https://www.instagram.com/quebrada_feliz_/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#instagram"/></svg> Acompanhe o projeto<span class="sr-only"> no Instagram, em nova aba</span></a></div><div class="footer-bottom"><span>Quebrada Feliz © <span data-year>2026</span></span><span>Projeto em processo de formalização como ONG.</span><a href="#inicio">Voltar ao início</a></div></div></footer>
 
-  <dialog class="photo-dialog" id="foto-do-projeto" aria-labelledby="photo-dialog-title" aria-describedby="photo-dialog-description">
-    <div class="photo-dialog-header">
-      <h2 id="photo-dialog-title">Registros do Quebrada Feliz</h2>
-      <form method="dialog"><button class="photo-dialog-close" type="submit" autofocus>Fechar foto</button></form>
-    </div>
-    <figure>
-      <img src="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" alt="Crianças e jovens participam de uma brincadeira com uma bola vermelha em um campo gramado." width="960" height="1280" loading="lazy" decoding="async">
-      <figcaption id="photo-dialog-description">Brincadeira com bola — registro do projeto.</figcaption>
-    </figure>
-    <a class="photo-dialog-original" href="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" target="_blank" rel="noopener">Abrir arquivo original <span class="sr-only">em nova aba</span></a>
-  </dialog>
-
-  <div class="reader-tools" aria-label="Opções de leitura"><span class="current-chapter" data-current-chapter>Boa leitura.</span><button type="button" class="reading-toggle" aria-pressed="false" title="Aumentar o texto da história"><span aria-hidden="true">Aa</span><span class="sr-only">Aumentar texto para leitura</span></button></div>
-  <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="sun" viewBox="0 0 60 60"><g fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"><circle cx="30" cy="30" r="10"/><path d="M30 3v9m0 36v9M3 30h9m36 0h9M11 11l7 7m24 24 7 7M11 49l7-7m24-24 7-7M18 3l4 10m16 34 4 10M3 18l10 4m34 16 10 4M3 42l10-4m34-16 10-4M18 57l4-10M38 13l4-10"/></g></symbol></defs></svg>
+  <dialog class="photo-dialog" id="foto-do-projeto" aria-labelledby="photo-dialog-title" aria-describedby="photo-dialog-description"><div class="photo-dialog-header"><h2 id="photo-dialog-title">Um registro da nossa comunidade</h2><form method="dialog"><button type="submit" class="dialog-close" autofocus>Fechar foto <span aria-hidden="true">×</span></button></form></div><figure><img src="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" alt="Crianças e jovens brincando com uma bola vermelha em um campo gramado." width="960" height="1280" loading="lazy" decoding="async"><figcaption id="photo-dialog-description">Brincadeira com bola. Fotografia real do Quebrada Feliz.</figcaption></figure><a class="text-link" href="./assets/quebrada-feliz-brincadeira-com-bola.jpeg" target="_blank" rel="noopener">Abrir foto original<span class="sr-only"> em nova aba</span></a></dialog>
+  <svg class="svg-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="sun" viewBox="0 0 60 60"><g fill="none" stroke="currentColor" stroke-width="3.3" stroke-linecap="round"><circle cx="30" cy="30" r="10"/><path d="M30 3v9m0 36v9M3 30h9m36 0h9M11 11l7 7m24 24 7 7M11 49l7-7m24-24 7-7M18 3l4 10m16 34 4 10M3 18l10 4m34 16 10 4M3 42l10-4m34-16 10-4M18 57l4-10M38 13l4-10"/></g></symbol>
+    <symbol id="smile" viewBox="0 0 60 60"><g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="30" cy="30" r="25"/><path d="M18 34c5 13 19 13 25-1M21 20v5m18-5v5"/></g></symbol>
+    <symbol id="spark" viewBox="0 0 100 100"><path d="m48 4 10 31L88 14 69 43l27 10-31 7 15 29-29-20-17 28-1-34L4 64l25-19L13 20l30 13Z" fill="currentColor"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="m12 20-8-8c-6-7 3-13 8-6 5-7 14-1 8 6Z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3 6 7 1-5 5 1 8-6-4-6 4 1-8-5-5 7-1Z"/></symbol>
+    <symbol id="music" viewBox="0 0 24 24"><path d="M9 18V5l12-3v13M9 9l12-3"/><ellipse cx="5.5" cy="18.5" rx="3.5" ry="2.5"/><ellipse cx="17.5" cy="15.5" rx="3.5" ry="2.5"/></symbol>
+    <symbol id="scissors" viewBox="0 0 24 24"><circle cx="5" cy="6" r="3"/><circle cx="5" cy="18" r="3"/><path d="m8 8 13 13M8 16 21 3m-9 9 3-3"/></symbol>
+    <symbol id="hands" viewBox="0 0 24 24"><path d="m2 10 5-6 5 3 5-3 5 6-9 10a2 2 0 0 1-3 0l-6-6m3-2 5 5m-2-8 3 3a2 2 0 0 0 3-3l-4-3M2 10l3 2m17-2-3 3"/></symbol>
+    <symbol id="shop" viewBox="0 0 24 24"><path d="M4 10v11h16V10M2 10l2-7h16l2 7M3 10c0 4 5 4 5 0 0 4 8 4 8 0 0 4 5 4 5 0M9 21v-6h6v6"/></symbol>
+    <symbol id="instagram" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="5" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8 11 7-4M8 13l7 4"/></symbol>
+  </defs></svg>
 </body>
 </html>
