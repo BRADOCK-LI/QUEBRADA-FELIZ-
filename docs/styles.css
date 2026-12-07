@@ -210,7 +210,7 @@ html:not(.has-js) [data-share] { display: none; }
 .footer-top { display: flex; justify-content: space-between; align-items: center; gap: 40px; padding-bottom: 37px; }
 .footer-brand { color: var(--yellow); font-size: 2.3rem; gap: 14px; }
 .footer-brand > svg { width: 63px; height: 63px; }
-.footer-brand > svg { color: var(--pink); }
+.footer-brand > svg { color: var(--yellow); }
 .footer-top > p { font-size: 1rem; font-weight: 700; line-height: 1.6; }
 .footer-instagram { display: flex; align-items: center; gap: 10px; font-size: .9375rem; font-weight: 900; }
 .footer-contacts { display: flex; flex-direction: column; gap: 13px; min-width: 0; max-width: 100%; }
