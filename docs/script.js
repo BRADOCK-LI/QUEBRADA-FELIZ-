@@ -1,9 +1,11 @@
 (() => {
   'use strict';
-  document.documentElement.classList.add('has-js');
+
+  const root = document.documentElement;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const menuButton = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('.main-nav');
+  const desktop = window.matchMedia('(min-width: 901px)');
   const closeMenu = (restoreFocus = false) => {
     navigation.classList.remove('open');
     document.body.classList.remove('menu-open');
@@ -17,56 +19,78 @@
     document.body.classList.toggle('menu-open', open);
     menuButton.setAttribute('aria-expanded', String(open));
     menuButton.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+    if (open) navigation.querySelector('a')?.focus();
   });
-  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => closeMenu()));
+  navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    const target = document.querySelector(link.hash);
+    closeMenu();
+    if (target) {
+      target.setAttribute('tabindex', '-1');
+      target.focus({ preventScroll: true });
+      target.addEventListener('blur', () => target.removeAttribute('tabindex'), { once: true });
+    }
+  }));
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape' && navigation.classList.contains('open')) closeMenu(true);
-    if (event.key === 'Tab' && navigation.classList.contains('open')) {
-      const links = [...navigation.querySelectorAll('a')];
-      const first = links[0];
-      const last = menuButton;
-      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    if (!navigation.classList.contains('open')) return;
+    if (event.key === 'Escape') closeMenu(true);
+    if (event.key === 'Tab') {
+      const last = [...navigation.querySelectorAll('a')].at(-1);
+      if (event.shiftKey && document.activeElement === menuButton) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && document.activeElement === last) {
+        event.preventDefault();
+        menuButton.focus();
+      }
     }
   });
-  const desktop = window.matchMedia('(min-width: 721px)');
+  document.addEventListener('click', event => {
+    if (navigation.classList.contains('open') && !event.target.closest('.site-header')) closeMenu();
+  });
   desktop.addEventListener('change', event => { if (event.matches) closeMenu(); });
+  root.classList.add('has-js');
 
-  const revealElements = [...document.querySelectorAll('.reveal')];
   if ('IntersectionObserver' in window && !reducedMotion.matches) {
     try {
-      const revealObserver = new IntersectionObserver(entries => {
+      const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
-          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
         });
-      }, { threshold: 0, rootMargin: '0px 0px -30px 0px' });
-      revealElements.forEach(element => revealObserver.observe(element));
-      document.documentElement.classList.add('js-ready');
+      }, { threshold: 0, rootMargin: '0px 0px -15px 0px' });
+      document.querySelectorAll('.reveal').forEach(element => observer.observe(element));
+      root.classList.add('js-ready');
       reducedMotion.addEventListener('change', event => {
-        if (event.matches) { document.documentElement.classList.remove('js-ready'); revealObserver.disconnect(); }
+        if (event.matches) {
+          root.classList.remove('js-ready');
+          observer.disconnect();
+        }
       });
-    } catch { document.documentElement.classList.remove('js-ready'); }
+    } catch { root.classList.remove('js-ready'); }
   }
 
   const chapters = [...document.querySelectorAll('.chapter')];
-  const chapterLabel = document.querySelector('[data-current-chapter]');
-  const readerTools = document.querySelector('.reader-tools');
+  const chapterLinks = [...document.querySelectorAll('.chapter-nav a')];
   let scrollFrame = 0;
   function updateReading() {
-    const total = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
-    const progress = total ? Math.max(0, Math.min(100, window.scrollY / total * 100)) : 0;
-    document.documentElement.style.setProperty('--reading-progress', progress.toFixed(2) + '%');
-    const firstChapter = chapters[0]?.getBoundingClientRect();
-    const lastChapter = chapters[chapters.length - 1]?.getBoundingClientRect();
-    const readingStory = firstChapter && lastChapter && firstChapter.top <= window.innerHeight * .7 && lastChapter.bottom >= window.innerHeight * .15;
-    readerTools.classList.toggle('visible', Boolean(readingStory));
-    const readingLine = window.innerHeight * .42;
-    let current = null;
-    chapters.forEach((chapter, index) => { if (chapter.getBoundingClientRect().top <= readingLine) current = index; });
-    chapterLabel.textContent = current === null ? 'Boa leitura.' : 'Capítulo 0' + (current + 1) + ' de 03';
+    const total = Math.max(0, root.scrollHeight - window.innerHeight);
+    const progress = total ? Math.max(0, Math.min(1, window.scrollY / total)) : 0;
+    root.style.setProperty('--reading-progress', progress.toFixed(4));
+    let activeChapter = null;
+    chapters.forEach(chapter => {
+      if (chapter.getBoundingClientRect().top <= window.innerHeight * .38) activeChapter = chapter.id;
+    });
+    chapterLinks.forEach(link => {
+      if (link.hash === '#' + activeChapter) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
     scrollFrame = 0;
   }
-  function requestReadingUpdate() { if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateReading); }
+  function requestReadingUpdate() {
+    if (!scrollFrame) scrollFrame = window.requestAnimationFrame(updateReading);
+  }
   window.addEventListener('scroll', requestReadingUpdate, { passive: true });
   window.addEventListener('resize', requestReadingUpdate, { passive: true });
   window.addEventListener('load', updateReading);
@@ -75,42 +99,47 @@
   document.querySelector('.reading-toggle').addEventListener('click', event => {
     const active = document.body.classList.toggle('large-text');
     event.currentTarget.setAttribute('aria-pressed', String(active));
-    event.currentTarget.setAttribute('title', active ? 'Restaurar tamanho do texto' : 'Aumentar o texto da história');
-    event.currentTarget.querySelector('.sr-only').textContent = active ? 'Restaurar tamanho do texto' : 'Aumentar texto para leitura';
+    event.currentTarget.querySelector('[data-reading-label]').textContent = active ? 'Restaurar texto' : 'Ampliar texto';
     requestReadingUpdate();
   });
-
   const wordCount = document.querySelector('.story').textContent.trim().split(/\s+/).length;
-  document.querySelector('[data-reading-time]').textContent = Math.max(1, Math.ceil(wordCount / 200)) + ' MIN DE LEITURA';
+  document.querySelector('[data-reading-time]').textContent = Math.max(1, Math.ceil(wordCount / 200)) + ' min de leitura';
   document.querySelector('[data-year]').textContent = new Date().getFullYear();
 
   const shareButton = document.querySelector('[data-share]');
   const shareStatus = document.querySelector('[data-share-status]');
   const shareFallback = document.querySelector('[data-share-fallback]');
-  function showShareFallback(url) {
+  const projectUrl = document.querySelector('link[rel="canonical"]').href;
+  function showShareFallback() {
     shareFallback.hidden = false;
     const field = shareFallback.querySelector('input');
-    field.value = url;
+    field.value = projectUrl;
     field.focus();
     field.select();
     shareStatus.textContent = 'O endereço está selecionado para você copiar.';
   }
   shareButton.addEventListener('click', async () => {
-    const url = new URL(window.location.href);
-    url.hash = '';
+    if (shareButton.disabled) return;
+    shareButton.disabled = true;
     shareStatus.textContent = '';
     shareFallback.hidden = true;
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: 'Quebrada Feliz', text: 'Conheça o Quebrada Feliz, um projeto em prol das crianças da quebrada.', url: url.href });
-        shareStatus.textContent = 'Obrigado por compartilhar o projeto.';
-        return;
-      } catch (error) { if (error.name === 'AbortError') return; }
-    }
-    if (navigator.clipboard && window.isSecureContext) {
-      try { await navigator.clipboard.writeText(url.href); shareStatus.textContent = 'Link copiado! Agora é só compartilhar.'; return; } catch { /* Allow manual copy below. */ }
-    }
-    showShareFallback(url.href);
+    try {
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: 'Quebrada Feliz', text: 'Crescer junto é mais feliz. Conheça o Quebrada Feliz e venha somar.', url: projectUrl });
+          shareStatus.textContent = 'Obrigado por fazer essa ideia chegar mais longe.';
+          return;
+        } catch (error) { if (error.name === 'AbortError') return; }
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        try {
+          await navigator.clipboard.writeText(projectUrl);
+          shareStatus.textContent = 'Link copiado! Agora é só compartilhar.';
+          return;
+        } catch { /* Keep a manual copy path when clipboard access is unavailable. */ }
+      }
+      showShareFallback();
+    } finally { shareButton.disabled = false; }
   });
 
   const photoDialog = document.querySelector('#foto-do-projeto');
@@ -123,7 +152,7 @@
           photoDialog.showModal();
           document.body.classList.add('photo-open');
           event.preventDefault();
-        } catch { /* Keep the original image link available if the dialog cannot open. */ }
+        } catch { /* Preserve the normal image link if the dialog cannot open. */ }
       });
     });
     photoDialog.addEventListener('close', () => document.body.classList.remove('photo-open'));
