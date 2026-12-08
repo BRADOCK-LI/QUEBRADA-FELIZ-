@@ -22,7 +22,7 @@
     if (open) navigation.querySelector('a')?.focus();
   });
   navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-    const target = document.querySelector(link.hash);
+    const target = link.hash ? document.querySelector(link.hash) : null;
     closeMenu();
     if (target) {
       target.setAttribute('tabindex', '-1');
