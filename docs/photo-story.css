@@ -96,3 +96,10 @@
   .photo-dialog-controls button > span { font-size: 1.25rem; }
 }
 @media print { .photo-story { display: none !important; } }
+
+
+/* Acesso ao rolo de memórias, em uma página separada. */
+.film-entry { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; margin: -10px 0 32px; padding: 18px 22px; border: 1px solid var(--ink); border-radius: 9px; background: var(--paper); box-shadow: 4px 4px 0 var(--pink); color: var(--ink); font-size: 1rem; }
+.film-entry strong { color: var(--blue); text-decoration: underline; text-underline-offset: 4px; }
+.film-entry:hover { background: var(--yellow); }
+.film-entry:focus-visible { outline: 3px solid var(--blue); outline-offset: 6px; }

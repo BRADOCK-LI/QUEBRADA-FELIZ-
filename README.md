@@ -12,6 +12,7 @@ Site do projeto em português, feito em HTML, CSS e JavaScript, para publicaçã
 - Foto real na abertura, preservada em seu arquivo e enquadramento originais, com visualizador ampliado.
 - As 52 fotografias fornecidas pelo responsável estão distribuídas em quatro momentos: sorrisos, brincadeira, cuidado e comunidade. Os destaques conduzem até os caminhos de apoio; cada momento tem um álbum expansível com todos os registros restantes.
 - Fotografias em WebP com versões responsivas e carregamento gradual. A ampliação usa arquivos de até 3.000 pixels no lado maior, com qualidade 92; a página escolhe arquivos menores conforme o espaço disponível. As proporções, as cores e as marcas já presentes nas fotos são preservadas, sem recortes ou filtros criativos.
+- Página separada em `docs/filme.html` com as 52 fotografias em um rolo de filme contínuo, quadros de dimensões iguais e imagens inteiras, sem recortes. Mantém a ordem temática do catálogo: sorrisos, brincadeira, cuidado e comunidade. Inclui pausa, três velocidades, seleção de fotografia e navegação por momentos. Inicia pausado com movimento reduzido; sem JavaScript, o rolo permite navegação horizontal.
 - História real aprovada, dividida em três capítulos com índice navegável.
 - Público do Dia das Crianças de 2023 a 2026, sem somar participantes de edições diferentes.
 - Missão, visão, valores e próximos passos, distinguindo planos de ações já realizadas.
@@ -52,6 +53,7 @@ Depois abra `http://localhost:8000`. O site funciona sem backend ou banco de dad
 
 ```sh
 node --check docs/script.js
+node --check docs/filme.js
 ```
 
 ## Arquivos
@@ -60,6 +62,9 @@ node --check docs/script.js
 docs/index.html
 docs/styles.css
 docs/photo-story.css
+docs/filme.html
+docs/filme.css
+docs/filme.js
 docs/script.js
 docs/assets/registros/catalog.json
 docs/assets/quebrada-hero.webp
@@ -68,3 +73,4 @@ docs/assets/sun.svg
 ```
 
 Fluxo de publicação baseado na [documentação oficial do GitHub Pages](https://docs.github.com/en/get-started/start-your-journey/deploying-your-website-automatically).
+
