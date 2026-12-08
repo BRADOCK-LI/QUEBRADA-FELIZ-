@@ -1,0 +1,522 @@
+[
+  {
+    "file": "03.jpg",
+    "source": "https://drive.google.com/file/d/1BjaloH2pcFM3qDf8qqhOxoUBS2pxH8Qm/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-03",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina sorrindo e segurando um bichinho de pelúcia.",
+    "featured": true
+  },
+  {
+    "file": "35.jpg",
+    "source": "https://drive.google.com/file/d/1loDJc73P3Hxrc2CUBSVo9xPjIoJaSDkE/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-35",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina sorrindo e acenando para a fotografia.",
+    "featured": true
+  },
+  {
+    "file": "41.jpg",
+    "source": "https://drive.google.com/file/d/19uL78yWzN4QS3vu5JBXkq73NMAFkD04J/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-41",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Duas crianças posando juntas e sorrindo durante o encontro.",
+    "featured": true
+  },
+  {
+    "file": "02.jpg",
+    "source": "https://drive.google.com/file/d/15_wAuT6E5j038f3Q2iJ0pPGe-L9yFuVz/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-02",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino segurando brinquedos durante um encontro do Quebrada Feliz.",
+    "featured": false
+  },
+  {
+    "file": "04.jpg",
+    "source": "https://drive.google.com/file/d/1c27b_gEZBXuYaB2xaiRUi6k_e0GzIDAn/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-04",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino com brinquedos nos braços, com outras pessoas ao fundo.",
+    "featured": false
+  },
+  {
+    "file": "05.jpg",
+    "source": "https://drive.google.com/file/d/1yCrQ3nCMxMmW2bdDr52FxXbIx-IeTMDg/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-05",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Mulher e criança posando juntas durante o encontro da comunidade.",
+    "featured": false
+  },
+  {
+    "file": "06.jpg",
+    "source": "https://drive.google.com/file/d/1VYQWK-4UxTpwCrRcnxvUFCnyVTiEIYUA/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-06",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina com pintura no rosto segurando uma sacola de presente.",
+    "featured": false
+  },
+  {
+    "file": "07.jpg",
+    "source": "https://drive.google.com/file/d/1cyMsrfattVq-7yHQEw4ekT6OzB6XideQ/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-07",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina sorrindo com roupa colorida e pintura no rosto.",
+    "featured": false
+  },
+  {
+    "file": "08.jpg",
+    "source": "https://drive.google.com/file/d/1obbrqbhz8k-gRE5XdKDF03W7ChWQ6lyk/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-08",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino de camiseta amarela sorrindo para a fotografia.",
+    "featured": false
+  },
+  {
+    "file": "09.jpg",
+    "source": "https://drive.google.com/file/d/1JhjF9iRsHxpBlWg_KmBQRBzUr6azlKr1/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-09",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino com pintura no rosto e camiseta de futebol.",
+    "featured": false
+  },
+  {
+    "file": "10.jpg",
+    "source": "https://drive.google.com/file/d/1fbS1I2zWxUvvIfUk4ROQjKmB1rakQu0u/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-10",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança segurando embalagens de doces durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "13.jpg",
+    "source": "https://drive.google.com/file/d/1_PVsEfPRD_x4qyM3upTGo2gABj0W6DWY/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-13",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina com pintura no rosto e camiseta azul.",
+    "featured": false
+  },
+  {
+    "file": "14.jpg",
+    "source": "https://drive.google.com/file/d/1p6yYTkVYOD1ym5tj-RuLQl893iGhzycE/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-14",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina sorrindo, com a quadra e outras pessoas ao fundo.",
+    "featured": false
+  },
+  {
+    "file": "15.jpg",
+    "source": "https://drive.google.com/file/d/124yNkyZi576Rc0Ha_LirpqFnk_qXeszf/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-15",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino de camiseta verde na quadra à noite.",
+    "featured": false
+  },
+  {
+    "file": "22.jpg",
+    "source": "https://drive.google.com/file/d/1xBJld3tE4mg_eeqqlKgRYAURMzylMQtI/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-22",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança pequena com laço no cabelo durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "23.jpg",
+    "source": "https://drive.google.com/file/d/1yZbL5k6jaHkefUvdYYtzuVFBOfQC4SfS/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-23",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança de camiseta do Brasil durante uma brincadeira.",
+    "featured": false
+  },
+  {
+    "file": "24.jpg",
+    "source": "https://drive.google.com/file/d/1p6YQpD8IBuK32Opo0_f7ppGwVE9nRsyH/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-24",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança sorrindo para a fotografia durante uma brincadeira.",
+    "featured": false
+  },
+  {
+    "file": "25.jpg",
+    "source": "https://drive.google.com/file/d/1sxn0ORiYfcFWQ6J_zVYnmdFmmk880Bj_/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-25",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança de camiseta azul sorrindo durante uma brincadeira.",
+    "featured": false
+  },
+  {
+    "file": "26 (1).jpg",
+    "source": "https://drive.google.com/file/d/1V3oyBcFlI6mLD7FUsK617QCviB4S1sre/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-26-1",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança de camiseta cinza sorrindo durante uma brincadeira.",
+    "featured": false
+  },
+  {
+    "file": "26.jpg",
+    "source": "https://drive.google.com/file/d/19ekRX2ndYZ5epguqzjgId0kAqxk3D3Xc/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-26",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Outro registro de uma criança sorrindo durante a brincadeira.",
+    "featured": false
+  },
+  {
+    "file": "27.jpg",
+    "source": "https://drive.google.com/file/d/1WdL3S3n2NITrkE28z4T9G6V-QUkgaKu5/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-27",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança de camiseta preta sorrindo e fazendo um gesto com a mão.",
+    "featured": false
+  },
+  {
+    "file": "31.jpg",
+    "source": "https://drive.google.com/file/d/16HJUsdSTLYBTAHR2GEcgyXVn7TPPzjyf/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-31",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino de camiseta verde com os participantes do encontro ao fundo.",
+    "featured": false
+  },
+  {
+    "file": "34 (1).jpg",
+    "source": "https://drive.google.com/file/d/1-6SvSue8syq69Mfd9xwervGqnGPIZhM-/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-34-1",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina sorrindo na quadra ao anoitecer.",
+    "featured": false
+  },
+  {
+    "file": "36.jpg",
+    "source": "https://drive.google.com/file/d/19-_tGaqND2hYsfN1YlX6ZTAmK9HaDFLG/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-36",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menina de roupa amarela sorrindo para a fotografia.",
+    "featured": false
+  },
+  {
+    "file": "37.jpg",
+    "source": "https://drive.google.com/file/d/1KpVQIs9BTz6p0hAfwwU07A1OVEq1uhBZ/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-37",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Menino com a mão junto ao rosto, na quadra ao entardecer.",
+    "featured": false
+  },
+  {
+    "file": "40.jpg",
+    "source": "https://drive.google.com/file/d/1IyWaRHzz9qnrXv9Efu7mirIOgIX637NA/view?usp=drivesdk",
+    "chapter": "em-imagens",
+    "asset": "foto-40",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Jovem de mochila olhando para a câmera durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "33.jpg",
+    "source": "https://drive.google.com/file/d/1AnxrcgmlAekfj4UZVTUQejiKdgHQCZ1s/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-33",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança fazendo um movimento de acrobacia sobre a grama.",
+    "featured": true
+  },
+  {
+    "file": "28.jpg",
+    "source": "https://drive.google.com/file/d/1qEhCW1LP5gwAjYI11bYNfKqFRIv_RAYE/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-28",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Participante de boné falando ao microfone na quadra.",
+    "featured": true
+  },
+  {
+    "file": "39.jpg",
+    "source": "https://drive.google.com/file/d/1cq7XOgo1joHF3l0Hq-piDSdCHHXwip3R/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-39",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança brincando com fios coloridos entre os dedos.",
+    "featured": true
+  },
+  {
+    "file": "11.jpg",
+    "source": "https://drive.google.com/file/d/19t1vs97wAA4_aX5HjWFJI0sRB0OG3Vkl/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-11",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Crianças lado a lado em uma fila na quadra.",
+    "featured": false
+  },
+  {
+    "file": "12.jpg",
+    "source": "https://drive.google.com/file/d/1abDYr6CNF2mpVcQqZEeIX_inmzSCA6_O/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-12",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Grafite colorido em um muro junto à quadra.",
+    "featured": false
+  },
+  {
+    "file": "16.jpg",
+    "source": "https://drive.google.com/file/d/1h7K3IOO6VkN69hmuUkwR8187PXMrYgM7/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-16",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Pessoas reunidas junto à tela da quadra durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "17.jpg",
+    "source": "https://drive.google.com/file/d/1zCvYLXp4wsyH45hPjzHI3Zk0oT7gngiD/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-17",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Vista da comunidade reunida na quadra iluminada à noite.",
+    "featured": false
+  },
+  {
+    "file": "18.jpg",
+    "source": "https://drive.google.com/file/d/1WvCLR90dBSsF8Clix70Nz8aAAJN4yTYz/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-18",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Participantes acompanhando o encontro na quadra à noite.",
+    "featured": false
+  },
+  {
+    "file": "29.jpg",
+    "source": "https://drive.google.com/file/d/1Xvai2jUb76iD_7QWXvKdLD7Ao9zLpzhJ/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-29",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Crianças e adultos reunidos junto à tela da quadra.",
+    "featured": false
+  },
+  {
+    "file": "30.jpg",
+    "source": "https://drive.google.com/file/d/1sjlIlup3Vy4osHzlm_-PYEIIxOf70kzk/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-30",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Vista de um grupo de crianças e adultos reunidos na quadra.",
+    "featured": false
+  },
+  {
+    "file": "50.jpg",
+    "source": "https://drive.google.com/file/d/1k5B5NpVnpE9s4b1DC3urCSVoYE54TvC5/view?usp=drivesdk",
+    "chapter": "brincar-junto",
+    "asset": "foto-50",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Montagem com participantes e uma roda de pessoas reunidas na quadra.",
+    "featured": false
+  },
+  {
+    "file": "44.jpg",
+    "source": "https://drive.google.com/file/d/1GscxoyWzKeMv9kUVfWEFhlLZcIVVqIs6/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-44",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança concentrada enquanto trança o cabelo de uma participante.",
+    "featured": true
+  },
+  {
+    "file": "46.jpg",
+    "source": "https://drive.google.com/file/d/1XjlImD90PhawoygPfqJ-dRWVe4IApMoK/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-46",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Criança de camiseta vermelha recebendo um corte de cabelo.",
+    "featured": true
+  },
+  {
+    "file": "32.jpg",
+    "source": "https://drive.google.com/file/d/1vL8Oo_WN1uzQ-S3PVejjKov7miRCRGQy/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-32",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Mulher preparando porções de pipoca durante o encontro.",
+    "featured": true
+  },
+  {
+    "file": "19.jpg",
+    "source": "https://drive.google.com/file/d/1akrVyloV4zjvLs0U73p5GSzApMUhKmc_/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-19",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Mulher fazendo tranças no cabelo de uma criança.",
+    "featured": false
+  },
+  {
+    "file": "20.jpg",
+    "source": "https://drive.google.com/file/d/1zoAnwF8yDA_1oIkzwuG6uDsEggMvsNrw/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-20",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Detalhe das mãos trançando o cabelo de uma criança.",
+    "featured": false
+  },
+  {
+    "file": "21.jpg",
+    "source": "https://drive.google.com/file/d/1gRyb4V81BH2qInYbMByUab2VD-2zxbZm/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-21",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Barbeiro aparando o cabelo de um participante.",
+    "featured": false
+  },
+  {
+    "file": "42.jpg",
+    "source": "https://drive.google.com/file/d/1HQ3QwuixvKBkFvAl1vl4NspyOADhUfUH/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-42",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Participantes reunidos ao redor de uma atividade de tranças.",
+    "featured": false
+  },
+  {
+    "file": "43.jpg",
+    "source": "https://drive.google.com/file/d/1Zxh2jFyhmSFAZeYGBUGAClmlPtzFtdxP/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-43",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Mulher fazendo tranças no cabelo de outra participante.",
+    "featured": false
+  },
+  {
+    "file": "45.jpg",
+    "source": "https://drive.google.com/file/d/1hBuwkbQkrHDPe_nwNcbVaVBwkSRiSRv4/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-45",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Barbeiro aparando o cabelo de uma criança.",
+    "featured": false
+  },
+  {
+    "file": "47.jpg",
+    "source": "https://drive.google.com/file/d/1nI5sHGdaN2zyj9FeKSUdLrFWI11Nrz2M/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-47",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Barbeiro atendendo uma criança, com outros participantes ao fundo.",
+    "featured": false
+  },
+  {
+    "file": "48.jpg",
+    "source": "https://drive.google.com/file/d/1St5lEJhFjd-NXQ6JQnsll-MlT9O4Dqq1/view?usp=drivesdk",
+    "chapter": "cuidado-de-perto",
+    "asset": "foto-48",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Detalhe de um corte de cabelo realizado durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "49 (2).jpg",
+    "source": "https://drive.google.com/file/d/1msySdEvdLRMhzTtqLlNcnFlKFmYUtcwA/view?usp=drivesdk",
+    "chapter": "gente-que-soma",
+    "asset": "foto-49-2",
+    "width": 3000,
+    "height": 1296,
+    "alt": "Comunidade reunida, com crianças e adultos sorrindo e levantando as mãos.",
+    "featured": true
+  },
+  {
+    "file": "49.jpg",
+    "source": "https://drive.google.com/file/d/1WBSUvdMMvEkaytQbWnEGzddyG8skC-Dk/view?usp=drivesdk",
+    "chapter": "gente-que-soma",
+    "asset": "foto-49",
+    "width": 3000,
+    "height": 1581,
+    "alt": "Fotografia do grupo reunido na quadra durante o encontro.",
+    "featured": true
+  },
+  {
+    "file": "DSC04274.jpg",
+    "source": "https://drive.google.com/file/d/1BCocZSBI-XQnVMMOhl2vlQvmyE-6VTHc/view?usp=drivesdk",
+    "chapter": "gente-que-soma",
+    "asset": "foto-dsc04274",
+    "width": 1688,
+    "height": 3000,
+    "alt": "Duas pessoas posando juntas na quadra durante o encontro.",
+    "featured": false
+  },
+  {
+    "file": "49 (1).jpg",
+    "source": "https://drive.google.com/file/d/1RF22_95AxT3afwFaLGQbHbh_TSn5j42v/view?usp=drivesdk",
+    "chapter": "gente-que-soma",
+    "asset": "foto-49-1",
+    "width": 3000,
+    "height": 1581,
+    "alt": "Grupo de pessoas posando juntas na quadra do encontro.",
+    "featured": false
+  }
+]

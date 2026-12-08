@@ -144,18 +144,64 @@
 
   const photoDialog = document.querySelector('#foto-do-projeto');
   if (photoDialog && typeof photoDialog.showModal === 'function') {
-    document.querySelectorAll('[data-open-photo]').forEach(link => {
+    const photoLinks = [...document.querySelectorAll('[data-open-photo]')];
+    const photoFigure = photoDialog.querySelector('figure');
+    const photoImage = photoFigure.querySelector('img');
+    const photoCaption = photoDialog.querySelector('#photo-dialog-description');
+    const photoSource = photoDialog.querySelector('[data-photo-source]');
+    const photoPosition = photoDialog.querySelector('[data-photo-position]');
+    const photoStatus = photoDialog.querySelector('[data-photo-status]');
+    let currentPhoto = 0;
+    let openingLink = null;
+
+    function showPhoto(index) {
+      currentPhoto = (index + photoLinks.length) % photoLinks.length;
+      const link = photoLinks[currentPhoto];
+      const thumbnail = link.querySelector('img');
+      photoFigure.setAttribute('aria-busy', 'true');
+      photoStatus.textContent = 'Carregando a foto em alta qualidade…';
+      photoImage.alt = thumbnail.alt;
+      photoImage.width = Number(thumbnail.getAttribute('width'));
+      photoImage.height = Number(thumbnail.getAttribute('height'));
+      photoImage.loading = 'eager';
+      photoImage.src = link.href;
+      photoCaption.textContent = link.dataset.photoCaption || link.closest('figure')?.querySelector('figcaption')?.textContent.trim() || thumbnail.alt;
+      photoSource.href = link.href;
+      photoPosition.textContent = (currentPhoto + 1) + ' de ' + photoLinks.length;
+    }
+    photoImage.addEventListener('load', () => {
+      photoFigure.setAttribute('aria-busy', 'false');
+      photoStatus.textContent = '';
+    });
+    photoImage.addEventListener('error', () => {
+      photoFigure.setAttribute('aria-busy', 'false');
+      photoStatus.textContent = 'Não foi possível carregar a foto. Tente abrir o arquivo pelo link abaixo.';
+    });
+    photoLinks.forEach((link, index) => {
       link.setAttribute('aria-haspopup', 'dialog');
       link.addEventListener('click', event => {
         if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         try {
+          openingLink = link;
+          showPhoto(index);
           photoDialog.showModal();
           document.body.classList.add('photo-open');
           event.preventDefault();
         } catch { /* Preserve the normal image link if the dialog cannot open. */ }
       });
     });
-    photoDialog.addEventListener('close', () => document.body.classList.remove('photo-open'));
+    photoDialog.querySelector('[data-photo-previous]').addEventListener('click', () => showPhoto(currentPhoto - 1));
+    photoDialog.querySelector('[data-photo-next]').addEventListener('click', () => showPhoto(currentPhoto + 1));
+    photoDialog.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+        event.preventDefault();
+        showPhoto(currentPhoto + (event.key === 'ArrowRight' ? 1 : -1));
+      }
+    });
+    photoDialog.addEventListener('close', () => {
+      document.body.classList.remove('photo-open');
+      openingLink?.focus({ preventScroll: true });
+    });
     photoDialog.addEventListener('click', event => {
       if (event.target !== photoDialog) return;
       const bounds = photoDialog.getBoundingClientRect();

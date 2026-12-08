@@ -10,11 +10,14 @@ Site do projeto em português, feito em HTML, CSS e JavaScript, para publicaçã
 
 - Visual inspirado em streetwear, com tipografia de cartaz, adesivos e cores acolhedoras.
 - Foto real na abertura, preservada em seu arquivo e enquadramento originais, com visualizador ampliado.
+- As 52 fotografias fornecidas pelo responsável estão distribuídas em quatro momentos: sorrisos, brincadeira, cuidado e comunidade. Os destaques conduzem até os caminhos de apoio; cada momento tem um álbum expansível com todos os registros restantes.
+- Fotografias em WebP com versões responsivas e carregamento gradual. A ampliação usa arquivos de até 3.000 pixels no lado maior, com qualidade 92; a página escolhe arquivos menores conforme o espaço disponível. As proporções, as cores e as marcas já presentes nas fotos são preservadas, sem recortes ou filtros criativos.
 - História real aprovada, dividida em três capítulos com índice navegável.
 - Público do Dia das Crianças de 2023 a 2026, sem somar participantes de edições diferentes.
 - Missão, visão, valores e próximos passos, distinguindo planos de ações já realizadas.
 - Apoio, voluntariado e parcerias pelo Instagram oficial @quebrada_feliz_.
 - Menu mobile com teclado e foco, texto ampliável, progresso de leitura e compartilhamento.
+- O visualizador permite avançar e voltar pelas fotos, usar as setas do teclado, fechar com Escape e retornar ao elemento que o abriu. Os álbuns e os links das fotos continuam funcionando sem JavaScript.
 - Conteúdo legível sem JavaScript e animações que respeitam movimento reduzido.
 
 ## Conteúdo
@@ -24,6 +27,8 @@ A história de Lucas, João, Sr. Manuel e Jeferson (Jefin) foi fornecida e aprov
 O projeto está em processo de formalização como ONG. Oficinas de hip-hop, dança, grafite e o curso de barbeiro são planos em preparação. Os botões de apoio levam ao Instagram oficial informado pelo responsável. O site não coleta inscrições nem recebe pagamentos.
 
 A aparência fica em docs/styles.css, os textos em docs/index.html e as interações em docs/script.js.
+
+A distribuição das fotografias também usa docs/photo-story.css. Os arquivos otimizados ficam em docs/assets/registros, com um catálogo que relaciona cada imagem à fonte enviada e ao seu capítulo. A sequência é temática; não atribui datas, nomes ou funções não confirmados às pessoas retratadas. As fotografias originais permanecem na pasta do Drive do responsável.
 
 ## Publicar pelo GitHub Pages
 
@@ -54,7 +59,9 @@ node --check docs/script.js
 ```text
 docs/index.html
 docs/styles.css
+docs/photo-story.css
 docs/script.js
+docs/assets/registros/catalog.json
 docs/assets/quebrada-hero.webp
 docs/assets/quebrada-feliz-brincadeira-com-bola.jpeg
 docs/assets/sun.svg
