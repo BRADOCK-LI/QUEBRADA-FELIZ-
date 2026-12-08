@@ -108,3 +108,12 @@ input[type='range']::-moz-range-thumb { width: 11px; height: 17px; background: v
   *, *::before, *::after { scroll-behavior: auto !important; }
   .film-ready .film-track { will-change: auto; }
 }
+
+/* The same film can sit inside the project's main page. */
+.film-embedded { --picture-height: 360px; }
+.film-embedded .film-header, .film-embedded .intro, .film-embedded .closing, .film-embedded .film-footer { display: none; }
+.film-embedded .chapter-nav { padding-top: 24px; margin-top: 0; }
+.film-embedded .controls { padding-bottom: 20px; }
+.film-embedded body::before { position: absolute; }
+@media (min-width: 1600px) { .film-embedded { --picture-height: 400px; } }
+@media (max-width: 760px) { .film-embedded { --picture-height: 320px; } }

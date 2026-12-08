@@ -50,6 +50,35 @@
   desktop.addEventListener('change', event => { if (event.matches) closeMenu(); });
   root.classList.add('has-js');
 
+  const homeFilm = document.querySelector('[data-home-film]');
+  if (homeFilm) {
+    let filmVisible = false;
+    const sendFilmState = () => {
+      homeFilm.contentWindow?.postMessage({ type: 'qf-film-visibility', visible: filmVisible }, window.location.origin);
+    };
+    window.addEventListener('message', event => {
+      if (event.origin !== window.location.origin || event.source !== homeFilm.contentWindow) return;
+      if (event.data?.type !== 'qf-film-height' || !Number.isFinite(event.data.height)) return;
+      const height = Math.max(480, Math.min(1600, Math.ceil(event.data.height)));
+      if (homeFilm.style.height !== height + 'px') homeFilm.style.height = height + 'px';
+    });
+    homeFilm.addEventListener('load', () => {
+      const rect = homeFilm.getBoundingClientRect();
+      filmVisible = rect.bottom > 0 && rect.top < window.innerHeight;
+      sendFilmState();
+      homeFilm.contentWindow?.postMessage({ type: 'qf-film-measure' }, window.location.origin);
+    });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(entries => {
+        filmVisible = entries[0].isIntersecting;
+        sendFilmState();
+      }, { threshold: 0 }).observe(homeFilm);
+    } else {
+      filmVisible = true;
+    }
+  }
+
+
   if ('IntersectionObserver' in window && !reducedMotion.matches) {
     try {
       const observer = new IntersectionObserver(entries => {

@@ -1,6 +1,9 @@
 (() => {
   'use strict';
 
+  const embedded = new URLSearchParams(window.location.search).get('embed') === '1';
+  if (embedded) document.documentElement.classList.add('film-embedded');
+
   const viewport = document.querySelector('[data-film-viewport]');
   const track = document.querySelector('[data-film-track]');
   if (!viewport || !track) return;
@@ -30,6 +33,7 @@
   let clonesBefore = 0;
   let active = -1;
   let playing = false;
+  let onScreen = !embedded;
   let ready = false;
   let userInteracted = false;
   let animation = null;
@@ -98,7 +102,7 @@
 
   function tick(time) {
     animation = null;
-    if (!playing || !ready || document.hidden) return;
+    if (!playing || !ready || document.hidden || !onScreen) return;
     if (previousTime !== null) {
       // Limit elapsed time so a busy frame or a background tab never skips a photo.
       const elapsed = Math.min(time - previousTime, 80) / 1000;
@@ -110,7 +114,7 @@
   }
 
   function startLoop() {
-    if (animation === null && playing && ready && !document.hidden) animation = requestAnimationFrame(tick);
+    if (animation === null && playing && ready && !document.hidden && onScreen) animation = requestAnimationFrame(tick);
   }
 
   function setPlaying(value) {
@@ -176,6 +180,33 @@
   reducedMotion.addEventListener('change', event => {
     if (event.matches) setPlaying(false);
   });
+
+  if (embedded) {
+    let reportedHeight = 0;
+    const reportHeight = () => {
+      const height = Math.ceil(document.body.getBoundingClientRect().height);
+      if (height !== reportedHeight) {
+        reportedHeight = height;
+        window.parent.postMessage({ type: 'qf-film-height', height }, window.location.origin);
+      }
+    };
+    window.addEventListener('message', event => {
+      if (event.origin !== window.location.origin || event.source !== window.parent) return;
+      if (event.data?.type === 'qf-film-visibility' && typeof event.data.visible === 'boolean') {
+        onScreen = event.data.visible;
+        stopLoop();
+        startLoop();
+      }
+      if (event.data?.type === 'qf-film-measure') {
+        reportedHeight = 0;
+        reportHeight();
+      }
+    });
+    new ResizeObserver(reportHeight).observe(document.body);
+    window.addEventListener('load', reportHeight);
+    reportHeight();
+  }
+
   new ResizeObserver(measure).observe(viewport);
 
   document.documentElement.classList.add('film-ready');

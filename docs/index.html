@@ -19,8 +19,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Nunito:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css?v=sol-amarelo-20261207">
-  <link rel="stylesheet" href="./photo-story.css?v=filme-20261208">
-  <script src="./script.js?v=menu-filme-20261208" defer></script>
+  <link rel="stylesheet" href="./photo-story.css?v=filme-integrado-20261208">
+  <script src="./script.js?v=filme-integrado-20261208" defer></script>
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -30,7 +30,7 @@
       <a class="brand" href="#inicio" aria-label="Quebrada Feliz, início"><svg aria-hidden="true" viewBox="0 0 60 60"><use href="#sun"/></svg><span>quebrada<br><b>feliz.</b></span></a>
       <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu"><span></span><span></span></button>
       <nav class="main-nav" id="navegacao" aria-label="Navegação principal">
-        <a href="#sobre">O projeto</a><a href="#em-imagens">Em imagens</a><a href="./filme.html" target="_blank" rel="noopener">Filme<span class="sr-only">, em nova aba</span></a><a href="#historia">História</a><a href="#impacto">Impacto</a>
+        <a href="#sobre">O projeto</a><a href="#em-imagens">Em imagens</a><a href="#filme">Filme</a><a href="#historia">História</a><a href="#impacto">Impacto</a>
         <a class="nav-support" href="#como-ajudar">Quero somar <svg aria-hidden="true" viewBox="0 0 24 24"><use href="#heart"/></svg></a>
       </nav>
     </div>
@@ -74,13 +74,22 @@
       </div>
     </section>
 
+    <section class="home-film" id="filme" aria-labelledby="home-film-title">
+      <div class="wrap home-film-heading">
+        <div><p class="eyebrow">Um filme feito de gente</p><h2 id="home-film-title">Nossa história,<br><span>em movimento.</span></h2></div>
+        <p>52 fotografias. Uma comunidade.<br>Um rolo de memórias para apreciar aqui, no seu tempo.</p>
+      </div>
+      <iframe class="home-film-player" data-home-film src="./filme.html?embed=1" title="Filme de memórias do Quebrada Feliz: 52 fotografias em movimento" width="1600" height="820" loading="lazy"></iframe>
+      <div class="wrap home-film-footer"><a href="./filme.html" target="_blank" rel="noopener">Abrir o filme em uma página separada<span class="sr-only">, em nova aba</span></a></div>
+    </section>
+
     <section class="photo-story photo-story--sorrisos section-space" id="em-imagens" aria-labelledby="photo-title-sorrisos">
       <div class="wrap">
         <div class="photo-story-heading reveal"><div><p class="eyebrow"><span class="photo-step">01</span> A alegria tem rosto</p><h2 id="photo-title-sorrisos">É por esses<br><span class="marker">sorrisos.</span></h2></div><p>Antes de qualquer palavra, um encontro. Olhares, abraços e a alegria de viver a infância perto de quem cuida.</p></div>
         <nav class="photo-journey" aria-label="Nossa comunidade em imagens">
           <a href="#em-imagens"><span>01</span> Sorrisos</a><a href="#brincar-junto"><span>02</span> Brincadeira</a><a href="#cuidado-de-perto"><span>03</span> Cuidado</a><a href="#gente-que-soma"><span>04</span> Comunidade</a>
         </nav>
-        <a class="film-entry" href="./filme.html" target="_blank" rel="noopener"><span>Nossas memórias, em movimento.</span><strong>Assistir ao filme<span class="sr-only"> com todas as 52 fotos, em nova aba</span></strong></a>
+        <a class="film-entry" href="#filme"><span>Nossas memórias, em movimento.</span><strong>Assistir ao filme<span class="sr-only"> com todas as 52 fotos, nesta página</span></strong></a>
         <div class="photo-story-grid reveal">
           <figure class="photo-frame" data-photo-file="03.jpg">
             <a href="./assets/registros/foto-03-3000.webp" target="_blank" rel="noopener" data-open-photo data-photo-caption="Alegria que cabe num abraço." aria-label="Ampliar: Menina sorrindo e segurando um bichinho de pelúcia.">
