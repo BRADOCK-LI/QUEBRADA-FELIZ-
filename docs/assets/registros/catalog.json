@@ -190,16 +190,6 @@
     "featured": false
   },
   {
-    "file": "26.jpg",
-    "source": "https://drive.google.com/file/d/19ekRX2ndYZ5epguqzjgId0kAqxk3D3Xc/view?usp=drivesdk",
-    "chapter": "em-imagens",
-    "asset": "foto-26",
-    "width": 1688,
-    "height": 3000,
-    "alt": "Outro registro de uma criança sorrindo durante a brincadeira.",
-    "featured": false
-  },
-  {
     "file": "27.jpg",
     "source": "https://drive.google.com/file/d/1WdL3S3n2NITrkE28z4T9G6V-QUkgaKu5/view?usp=drivesdk",
     "chapter": "em-imagens",
@@ -507,16 +497,6 @@
     "width": 1688,
     "height": 3000,
     "alt": "Duas pessoas posando juntas na quadra durante o encontro.",
-    "featured": false
-  },
-  {
-    "file": "49 (1).jpg",
-    "source": "https://drive.google.com/file/d/1RF22_95AxT3afwFaLGQbHbh_TSn5j42v/view?usp=drivesdk",
-    "chapter": "gente-que-soma",
-    "asset": "foto-49-1",
-    "width": 3000,
-    "height": 1581,
-    "alt": "Grupo de pessoas posando juntas na quadra do encontro.",
     "featured": false
   }
 ]

@@ -10,9 +10,9 @@ Site do projeto em português, feito em HTML, CSS e JavaScript, para publicaçã
 
 - Visual inspirado em streetwear, com tipografia de cartaz, adesivos e cores acolhedoras.
 - Foto real na abertura, preservada em seu arquivo e enquadramento originais, com visualizador ampliado.
-- As 52 fotografias fornecidas pelo responsável estão distribuídas em quatro momentos: sorrisos, brincadeira, cuidado e comunidade. Os destaques conduzem até os caminhos de apoio; cada momento tem um álbum expansível com todos os registros restantes.
+- As 50 fotografias únicas selecionadas dos arquivos fornecidos pelo responsável estão distribuídas em quatro momentos: sorrisos, brincadeira, cuidado e comunidade. Os destaques conduzem até os caminhos de apoio; cada momento tem um álbum expansível com todos os registros restantes.
 - Fotografias em WebP com versões responsivas e carregamento gradual. A ampliação usa arquivos de até 3.000 pixels no lado maior, com qualidade 92; a página escolhe arquivos menores conforme o espaço disponível. As proporções, as cores e as marcas já presentes nas fotos são preservadas, sem recortes ou filtros criativos.
-- Página separada em `docs/filme.html` com as 52 fotografias em um rolo de filme contínuo, quadros de dimensões iguais e imagens inteiras, sem recortes. Mantém a ordem temática do catálogo: sorrisos, brincadeira, cuidado e comunidade. Inclui pausa, três velocidades, seleção de fotografia e navegação por momentos. Inicia pausado com movimento reduzido; sem JavaScript, o rolo permite navegação horizontal.
+- Página separada em `docs/filme.html` com as 50 fotografias únicas em um rolo de filme contínuo, quadros de dimensões iguais e imagens inteiras, sem recortes. Mantém a ordem temática do catálogo: sorrisos, brincadeira, cuidado e comunidade. Inclui pausa, três velocidades, seleção de fotografia e navegação por momentos. Inicia pausado com movimento reduzido; sem JavaScript, o rolo permite navegação horizontal.
 - História real aprovada, dividida em três capítulos com índice navegável.
 - Público do Dia das Crianças de 2023 a 2026, sem somar participantes de edições diferentes.
 - Missão, visão, valores e próximos passos, distinguindo planos de ações já realizadas.
@@ -29,7 +29,7 @@ O projeto está em processo de formalização como ONG. Oficinas de hip-hop, dan
 
 A aparência fica em docs/styles.css, os textos em docs/index.html e as interações em docs/script.js.
 
-A distribuição das fotografias também usa docs/photo-story.css. Os arquivos otimizados ficam em docs/assets/registros, com um catálogo que relaciona cada imagem à fonte enviada e ao seu capítulo. A sequência é temática; não atribui datas, nomes ou funções não confirmados às pessoas retratadas. As fotografias originais permanecem na pasta do Drive do responsável.
+A distribuição das fotografias também usa docs/photo-story.css. Os arquivos otimizados ficam em docs/assets/registros, com um catálogo que relaciona cada imagem à fonte enviada e ao seu capítulo. A sequência é temática; não atribui datas, nomes ou funções não confirmados às pessoas retratadas. As fotografias originais permanecem na pasta do Drive do responsável. Duas cópias repetidas foram retiradas da galeria e do filme; o catálogo mantém os 50 registros distintos na ordem temática.
 
 ## Publicar pelo GitHub Pages
 
